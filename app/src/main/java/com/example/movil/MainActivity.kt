@@ -13,6 +13,7 @@ import retrofit2.Response
 import android.widget.Button
 import androidx.activity.enableEdgeToEdge
 
+
 class MainActivity : AppCompatActivity() {
 
     private lateinit var adaptadorEmpleados: EmpleadoAdapter

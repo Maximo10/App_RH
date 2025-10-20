@@ -32,6 +32,7 @@ class Modificar : AppCompatActivity() {
         botonActualizar = findViewById(R.id.botonModificar)
         botonVolver = findViewById(R.id.botonVolver)
 
+
         // Obtener datos del Intent
         idEmpleado = intent.getStringExtra("_id")
         val nombre = intent.getStringExtra("nombre")
