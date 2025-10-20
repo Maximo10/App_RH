@@ -17,4 +17,3 @@ data class EmpleadoCreacion(
     val departamento: String,
     val posicion: String
 )
-

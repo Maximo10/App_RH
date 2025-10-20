@@ -30,4 +30,3 @@ interface ApiServices {
         @Body empleado: EmpleadoCreacion
     ): Call<EmpleadoCreacion>
 }
-
